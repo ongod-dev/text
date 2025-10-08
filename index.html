@@ -1,0 +1,357 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body>
+  
+
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Boost'Local — Agence digitale pour commerces locaux</title>
+  <meta name="description" content="Boost'Local — Création de site web, community management et publicité digitale pour petites entreprises." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/heroicons@2.0.13/dist/24/outline.js"></script>
+  <style>
+    :root{
+      --bg:#0f1724; /* very dark */
+      --card:#0b1220;
+      --primary:#0ea5a4; /* teal */
+      --accent:#06b6d4;
+      --muted:#94a3b8;
+      --glass:rgba(255,255,255,0.04);
+      --radius:14px;
+      --max:1100px;
+      --accent-2:#34d399;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;color:#e6eef8;background:linear-gradient(180deg,#071029 0%, #081228 40%, #071633 100%);}
+    a{color:var(--primary);text-decoration:none}
+    .container{max-width:var(--max);margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--accent));display:flex;align-items:center;justify-content:center;color:#052022;font-weight:700}
+    nav{display:flex;gap:18px;align-items:center}
+    .btn{background:var(--primary);color:#052022;padding:10px 14px;border-radius:10px;font-weight:600;border:none;cursor:pointer}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;color:var(--muted)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:28px 0}
+    .hero-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:28px;border-radius:18px;box-shadow:0 6px 20px rgba(2,6,23,0.6);backdrop-filter: blur(6px)}
+    h1{margin:0;font-size:34px;line-height:1.04;color:#f8fafc}
+    p.lead{color:var(--muted);margin-top:12px}
+    .cta-row{margin-top:18px;display:flex;gap:12px}
+    .features{display:flex;gap:12px;margin-top:18px}
+    .feature{background:var(--glass);padding:10px;border-radius:12px;color:var(--muted);font-size:14px}
+
+    /* Cards */
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .card{background:var(--card);padding:16px;border-radius:12px}
+    .small{font-size:13px;color:var(--muted)}
+
+    /* Services */
+    section.services{margin-top:28px}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .service-item{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:18px;border-radius:12px}
+    .service-item h4{margin:0 0 8px 0}
+    .service-item p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Pricing */
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+    .price-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:20px;border-radius:12px;text-align:center}
+    .price-card h3{margin:6px 0}
+    .price{font-size:22px;font-weight:700;color:var(--accent-2)}
+    .price-list{list-style:none;padding:0;margin:12px 0 18px 0;color:var(--muted)}
+    .price-list li{padding:6px 0}
+
+    /* Portfolio */
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .thumb{background:linear-gradient(135deg,#0b1220 0%, #051022 100%);height:140px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600}
+
+    /* Contact */
+    .contact{display:grid;grid-template-columns:1fr 420px;gap:18px;margin-top:22px}
+    form{background:var(--card);padding:18px;border-radius:12px}
+    label{display:block;margin-bottom:6px;color:var(--muted);font-size:13px}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#e6eef8}
+    textarea{min-height:120px}
+    .whatsapp{display:flex;gap:10px;align-items:center;background:linear-gradient(90deg,var(--accent),var(--primary));padding:12px;border-radius:10px;color:#052022;font-weight:700}
+
+    footer{margin-top:34px;padding:18px;color:var(--muted);text-align:center}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .container{padding:18px}
+      .cards{grid-template-columns:repeat(2,1fr)}
+      .services-grid{grid-template-columns:repeat(2,1fr)}
+      .portfolio{grid-template-columns:repeat(2,1fr)}
+      .contact{grid-template-columns:1fr}
+    }
+    @media (max-width:560px){
+      .cards{grid-template-columns:1fr}
+      .services-grid{grid-template-columns:1fr}
+      .portfolio{grid-template-columns:1fr}
+      nav{display:none}
+    }
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .pill{background:rgba(255,255,255,0.04);padding:6px 10px;border-radius:999px;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">B'</div>
+        <div>
+          <div style="font-weight:700;color:#f8fafc">Boost'Local</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">Agence digitale pour commerces locaux</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services" class="muted">Services</a>
+        <a href="#packs" class="muted">Packs</a>
+        <a href="#portfolio" class="muted">Portfolio</a>
+        <a href="#contact" class="muted">Contact</a>
+        <button class="btn">Demander un devis</button>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <div class="pill">Site web • Social • Ads</div>
+        <h1>Boost'Local — Aidez votre commerce local à attirer plus de clients grâce au digital</h1>
+        <p class="lead">Création de sites vitrine et e‑commerce, gestion des réseaux sociaux et campagnes publicitaires ciblées. Des solutions clef-en-main pour entrepreneurs locaux.</p>
+        <div class="cta-row">
+          <button class="btn">Obtenir un devis gratuit</button>
+          <a class="ghost" href="#packs">Voir les packs</a>
+        </div>
+        <div class="features">
+          <div class="feature">Livraison rapide</div>
+          <div class="feature">Paiement mobile money</div>
+          <div class="feature">Support local</div>
+        </div>
+
+        <div class="cards" style="margin-top:20px">
+          <div class="card">
+            <div class="small">Délais</div>
+            <div style="font-weight:700;margin-top:6px">Sites en 7–10 jours</div>
+          </div>
+          <div class="card">
+            <div class="small">Maintenance</div>
+            <div style="font-weight:700;margin-top:6px">Plans mensuels disponibles</div>
+          </div>
+          <div class="card">
+            <div class="small">Formation</div>
+            <div style="font-weight:700;margin-top:6px">Formation client incluse</div>
+          </div>
+        </div>
+      </div>
+
+      <aside style="padding:18px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);height:fit-content">
+        <div style="font-size:13px;color:var(--muted)">Offre spéciale lancement</div>
+        <h3 style="margin-top:6px">-20% sur les 10 premiers clients</h3>
+        <div style="margin-top:12px">
+          <div class="muted">Pack recommandé</div>
+          <div style="font-weight:700;margin-top:6px">Pack Silver — Croissance locale</div>
+        </div>
+        <div style="margin-top:18px">
+          <div class="muted">Contact rapide</div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-direction:column">
+            <a class="whatsapp" href="https://wa.me/22890000000" target="_blank">📲 WhatsApp</a>
+            <a class="ghost" href="#contact">✉️ Demander un devis</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Présentation Boost'Local -->
+    <section id="avantages" style="margin:38px 0 0 0">
+      <div style="max-width:800px;margin:0 auto;background:var(--card);border-radius:16px;padding:32px 24px;box-shadow:0 2px 16px #0003">
+        <h2 style="color:#e6eef8;text-align:center;font-size:2rem;font-weight:700;margin-bottom:18px">Boost'Local, votre partenaire digital</h2>
+        <p style="font-size:1.15rem;line-height:1.7;color:#e6eef8;margin-bottom:12px;text-align:center">Boost’Local est une agence digitale spécialisée dans l’accompagnement des petites entreprises et commerces locaux pour développer leur visibilité sur Internet. Notre objectif est de permettre à chaque entreprise, quelle que soit sa taille, de bénéficier d’outils digitaux modernes et efficaces pour attirer des clients, augmenter ses ventes et se démarquer de la concurrence.</p>
+        <p style="font-size:1.15rem;line-height:1.7;color:#e6eef8;text-align:center">Nous proposons une approche personnalisée et adaptée à chaque client, avec des services qui vont de la création de sites web et boutiques en ligne à la gestion des réseaux sociaux et campagnes publicitaires. Grâce à notre expertise, votre présence digitale devient un véritable levier de croissance.</p>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <h2 style="color:#e6eef8">Nos services</h2>
+      <p class="muted">Solutions adaptées aux artisans, commerces et petites entreprises locales.</p>
+      <div class="services-grid" style="margin-top:12px">
+        <div class="service-item">
+          <span><svg width="24" height="24" fill="none"><path d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V7" stroke="#0ea5a4" stroke-width="2"/></svg></span>
+          <h4>Création de site web</h4>
+          <p>Sites vitrines et e‑commerce, responsive, optimisation basique SEO et intégration paiement mobile.</p>
+        </div>
+        <div class="service-item">
+          <span><svg width="24" height="24" fill="none"><path d="M17 8a5 5 0 11-10 0 5 5 0 0110 0z" stroke="#0ea5a4" stroke-width="2"/><path d="M12 13v7" stroke="#0ea5a4" stroke-width="2"/><path d="M9 20h6" stroke="#0ea5a4" stroke-width="2"/></svg></span>
+          <h4>Community management</h4>
+          <p>Création de contenus, planification, gestion des interactions et reporting mensuel.</p>
+        </div>
+        <div class="service-item">
+          <span><svg width="24" height="24" fill="none"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3" stroke="#0ea5a4" stroke-width="2"/></svg></span>
+          <h4>Publicité digitale</h4>
+          <p>Campagnes Facebook & Google Ads pour attirer des clients locaux rapidement.</p>
+        </div>
+        <div class="service-item">
+          <span><svg width="24" height="24" fill="none"><path d="M12 4v16m8-8H4" stroke="#0ea5a4" stroke-width="2"/></svg></span>
+          <h4>Création de boutiques Shopify</h4>
+          <p>Conception, paramétrage et accompagnement pour lancer votre boutique Shopify professionnelle.</p>
+        </div>
+        <div class="service-item">
+          <span><svg width="24" height="24" fill="none"><circle cx="12" cy="12" r="10" stroke="#0ea5a4" stroke-width="2"/><path d="M12 8v4l3 3" stroke="#0ea5a4" stroke-width="2"/></svg></span>
+          <h4>Branding</h4>
+          <p>Logo, charte graphique et visuels pour réseaux sociaux pour renforcer l'image de marque.</p>
+        </div>
+        <div class="service-item">
+          <span><svg width="24" height="24" fill="none"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke="#0ea5a4" stroke-width="2"/></svg></span>
+          <h4>Référencement local</h4>
+          <p>Optimisation Google My Business et pages locales pour apparaître dans les recherches locales.</p>
+        </div>
+        <div class="service-item">
+          <span><svg width="24" height="24" fill="none"><rect x="3" y="7" width="18" height="10" rx="2" stroke="#0ea5a4" stroke-width="2"/><path d="M8 11v2m4-2v2m4-2v2" stroke="#0ea5a4" stroke-width="2"/></svg></span>
+          <h4>Maintenance & Formation</h4>
+          <p>Mises à jour, sauvegardes et formation pour que le client puisse gérer son site.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="packs" style="margin-top:18px">
+      <h2 style="color:#e6eef8">Nos packs</h2>
+      <p class="muted">Choisis le pack qui correspond à ton budget et à tes objectifs.</p>
+      <div class="pricing" style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px">
+        <div class="price-card" style="min-width:0">
+          <div class="muted"><svg width="20" height="20" fill="none"><path d="M12 2a1 1 0 00-2 0v1H7a2 2 0 00-2 2v1h10V5a2 2 0 00-2-2h-3V2z" stroke="#fbbf24" stroke-width="2"/></svg> Pack Bronze</div>
+          <h3>Visibilité de base</h3>
+          <div class="price">25 000 FCFA</div>
+          <ul class="price-list">
+            <li>Site 3 pages</li>
+            <li>Page Facebook & Instagram</li>
+            <li>4 posts/mois</li>
+          </ul>
+          <button class="btn">Choisir</button>
+        </div>
+        <div class="price-card" style="min-width:0">
+          <div class="muted"><svg width="20" height="20" fill="none"><path d="M10 2a8 8 0 100 16 8 8 0 000-16z" stroke="#a3a3a3" stroke-width="2"/></svg> Pack Silver</div>
+          <h3>Croissance locale</h3>
+          <div class="price">120 000 FCFA</div>
+          <ul class="price-list">
+            <li>Site 5 pages + SEO local</li>
+            <li>8 posts/mois + 1 campagne</li>
+            <li>Logo simple inclus</li>
+          </ul>
+          <button class="btn">Choisir</button>
+        </div>
+        <div class="price-card" style="min-width:0">
+          <div class="muted"><svg width="20" height="20" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L17.18 22 12 18.56 6.82 22 8 14.14l-5-4.87 6.91-1.01L12 2z" stroke="#f59e42" stroke-width="2"/></svg> Pack Gold</div>
+          <h3>Boost complet</h3>
+          <div class="price">250 000 FCFA</div>
+          <ul class="price-list">
+            <li>Site e‑commerce ou avancé</li>
+            <li>Community management complet</li>
+            <li>2 campagnes publicitaires/mois</li>
+          </ul>
+          <button class="btn">Choisir</button>
+        </div>
+      </div>
+      <style>
+        @media (max-width:900px) {
+          .pricing {
+            grid-template-columns:1fr 1fr!important;
+          }
+        }
+        @media (max-width:600px) {
+          .pricing {
+            grid-template-columns:1fr!important;
+          }
+        }
+      </style>
+    </section>
+
+    <section id="portfolio" style="margin-top:28px">
+      <h2 style="color:#e6eef8">Portfolio</h2>
+      <p class="muted">Exemples de réalisations & templates</p>
+      <div class="portfolio" style="margin-top:12px">
+        <div class="thumb">Salon "La Coupe" — Site vitrine</div>
+        <div class="thumb">Boulangerie "Le Fournil" — E‑commerce</div>
+        <div class="thumb">Restaurant "Chez Mimi" — Réseaux sociaux</div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div>
+        <h2 style="color:#e6eef8">Contacte‑nous</h2>
+        <p class="muted">Dis-nous en plus sur ton projet et nous te rappelons pour une estimation gratuite.</p>
+        <div style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <div style="background:var(--card);padding:12px;border-radius:10px;display:flex;align-items:center;gap:8px">
+            <svg width="20" height="20" fill="none"><path d="M12 2C7.03 2 2.73 6.11 2.05 11.02c-.07.54.36.98.91.98h16.08c.55 0 .98-.44.91-.98C21.27 6.11 16.97 2 12 2z" stroke="#0ea5a4" stroke-width="2"/></svg>
+            <div>
+              <div class="muted">Localisation</div>
+              <div style="font-weight:700;margin-top:6px">Lomé, Togo</div>
+            </div>
+          </div>
+          <div style="background:var(--card);padding:12px;border-radius:10px;display:flex;align-items:center;gap:8px">
+            <svg width="20" height="20" fill="none"><path d="M2 8.5V17a2 2 0 002 2h12a2 2 0 002-2V8.5" stroke="#0ea5a4" stroke-width="2"/><path d="M17 8.5V7a5 5 0 00-10 0v1.5" stroke="#0ea5a4" stroke-width="2"/></svg>
+            <div>
+              <div class="muted">Téléphone</div>
+              <div style="font-weight:700;margin-top:6px">+228 90 00 00 00</div>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:12px;display:flex;align-items:center;gap:8px">
+          <svg width="20" height="20" fill="none"><path d="M2.5 6.5l7.5 5 7.5-5" stroke="#0ea5a4" stroke-width="2"/><rect x="2.5" y="6.5" width="15" height="7" rx="2" stroke="#0ea5a4" stroke-width="2"/></svg>
+          <div>
+            <div class="muted">Email</div>
+            <div style="font-weight:700">contact@boostlocal.tg</div>
+          </div>
+        </div>
+      </div>
+
+      <form onsubmit="handleSubmit(event)">
+        <label for="name">Nom</label>
+        <input id="name" name="name" placeholder="Ton nom" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="email@exemple.com" required>
+        <label for="service">Service intéressé</label>
+        <select id="service" name="service">
+          <option>Site vitrine</option>
+          <option>Site e‑commerce</option>
+          <option>Community management</option>
+          <option>Publicité digitale</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Parle-nous de ton projet"></textarea>
+        <div style="margin-top:12px;display:flex;gap:10px;align-items:center">
+          <button class="btn" type="submit">Envoyer</button>
+          <a class="ghost" href="https://wa.me/22890000000">Contact WhatsApp</a>
+        </div>
+        <div id="formStatus" style="margin-top:10px;color:var(--muted)"></div>
+      </form>
+    </section>
+
+    <footer>
+      © Boost'Local — Tous droits réservés • Conçu par Herman
+    </footer>
+  </div>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const status = document.getElementById('formStatus');
+      status.textContent = 'Merci — ta demande a été reçue. Nous te contacterons bientôt.';
+      // Note: ici il faudrait connecter à un backend ou utiliser un service email (ex: Formspree) pour envoyer réellement le message.
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
+
